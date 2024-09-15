@@ -1,0 +1,1 @@
+Thank you for visiting the Olivia documentation. We hope you found everything you need to get started and contribute to the project. Feel free to explore the repository, open issues, and suggest improvements.
